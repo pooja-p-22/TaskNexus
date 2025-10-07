@@ -1,0 +1,1 @@
+//Global state (tasks + CRUD functions) -->Holds task list, add, delete, toggle completion functions.
